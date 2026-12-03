@@ -1,4 +1,4 @@
-# Cascading Dropdowns for Flutter
+# Dropdown Cascade · Flutter dependent menus
 
 **Pick a category, and the next menu shows only the options that belong to it.** This Arabic right-to-left Flutter form demonstrates dependent selections with GetX.
 
